@@ -81,7 +81,7 @@
 - [ ] Header shows “All apps” when no folder is selected.
 - [ ] Header shows selected folder name when a folder is selected.
 - [ ] Folder selection still updates apps list.
-**Files You'll Likely Touch:** `frontend/src/HomePage/HomePage.jsx` owns `currentFolder` and passes it to children (`frontend/src/HomePage/HomePage.jsx:283-315`, `frontend/src/HomePage/HomePage.jsx:1797-1809`); `frontend/src/HomePage/Header` if header rendering lives there.
+**Files You'll Likely Touch:** `frontend/src/HomePage/HomePage.jsx` owns `currentFolder` and passes it to children (`frontend/src/HomePage/HomePage.jsx:283-315`, `frontend/src/HomePage/HomePage.jsx:1797-1809`); `frontend/src/HomePage/Header.jsx` if header rendering lives there (`HomePage.jsx` does not import it directly).
 **High-Level Implementation Plan:**
 1. Find where `HomeHeader` is rendered in `HomePage.jsx`.
 2. Pass `this.state.currentFolder` or computed label to header.
